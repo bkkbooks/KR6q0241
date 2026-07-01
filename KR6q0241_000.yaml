@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6q0241/g/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 坐禪箴
+  edition:
+    short: g
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/G/G084/G084n2084.xml
+    old_id: G084n2084
+hash: sha256:fd83d1e439916f94f8fd691dfddd011f3fb43cc930582831500d3e9f0195fb35

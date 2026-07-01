@@ -1,0 +1,32 @@
+canonical_identifier: bkk:krp/KR6q0241/G/v1
+canonical_location: https://kanripo.org/bkk/KR6q0241/G/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 坐禪箴
+  identifiers:
+    krp: KR6q0241
+    cbeta: G084n2084
+    cbeta_old_id: G084n2084
+    authorityid: CA0008095
+    json_key: G2084
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/G/G084/G084n2084.xml
+    old_id: G084n2084
+  edition:
+    short: G
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0241_000-G.yaml, hash: 'sha256:fd83d1e439916f94f8fd691dfddd011f3fb43cc930582831500d3e9f0195fb35'}
+  - {seq: 1, filename: KR6q0241_001-G.yaml, hash: 'sha256:ec16a9c16483cecdab0c5a0bf495d8c3ac758e3f8978c2de5d5e25c29af66d5f'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0241_000-G.markers.yaml, hash: 'sha256:1ae41a1df51d5ae661686e3b7d12e018345037786487241508b7f8705e5f9242'}
+  - {seq: 1, role: markers, filename: assets/KR6q0241_001-G.markers.yaml, hash: 'sha256:4963aac883f7bc5f21e77352262546db322ef13bb59aa9768126df828b76a5d3'}
+table_of_contents:
+- ref: {seq: 1, marker_id: KR6q0241_G_001-juan-start, span: [body, 0, 105]}
+  label: 坐禪箴
+  type: juan
+  level: 1
+hash: sha256:9bad78539eb18678aaa0e6f56decd5a053a660fd06f3e683f858809e6f01a2f6

@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6q0241/g/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 永平承陽大師道元撰佛佛要機祖祖機要不思量而現不回互而成不思量而現其現自親不回互而成其成自證其現自親曾無染汙其成自證曾無正偏曾無染汙之親其親無委而脫落曾無正偏之證其證無圖而工夫水清徹地兮魚行似魚空闊透天兮鳥飛如鳥
+  hash: sha256:118841f075f24b8a378f076cff219a1341289869c13e554f8b1ccbd5fe5251ca
+  markers:
+  - {type: 'cbeta:juan-start', offset: 0, content: 坐禪箴, id: KR6q0241_G_001-juan-start, juan_n: '001', jhead: 坐禪箴}
+  - {type: 'cbeta:juan-end', offset: 105, content: 坐禪箴, id: KR6q0241_G_001-juan-end, juan_n: '001', jhead: 坐禪箴}
+metadata:
+  title: 坐禪箴
+  edition:
+    short: g
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/G/G084/G084n2084.xml
+    old_id: G084n2084
+hash: sha256:ec16a9c16483cecdab0c5a0bf495d8c3ac758e3f8978c2de5d5e25c29af66d5f
